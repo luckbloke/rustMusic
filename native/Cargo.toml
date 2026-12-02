@@ -1,0 +1,21 @@
+[package]
+name = "melody_native"
+version = "0.7.0"
+edition = "2021"
+description = "On-device AI lyric + composition + MP3 engine for the Shenglan Flutter app"
+license = "MIT"
+
+[lib]
+name = "melody_native"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusty_mp3 = "1.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"

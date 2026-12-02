@@ -1,0 +1,20 @@
+{
+  "name": "两段式链路自检",
+  "onnx": {
+    "model_file": "model_a.onnx",
+    "sample_rate": 8000,
+    "n_mels": 4,
+    "frontend": "",
+    "inputs": [
+      {
+        "name": "x",
+        "kind": "phoneme_ids"
+      }
+    ],
+    "vocoder_file": "model_b.onnx",
+    "vocoder_input": "mel",
+    "vocoder_layout": "tn",
+    "license": "mit",
+    "attribution": "self-test"
+  }
+}

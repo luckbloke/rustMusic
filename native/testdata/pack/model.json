@@ -1,0 +1,31 @@
+{
+  "name": "测试正弦歌声",
+  "description": "仅用于验证 ONNX 链路的最小模型（1 秒 440Hz，幅度随音素 id 变化）",
+  "license": "MIT",
+  "license_url": "https://opensource.org/licenses/MIT",
+  "attribution": "声澜音乐自检用模型",
+  "formant_scale": 1.0,
+  "brightness": 1.0,
+  "onnx": {
+    "model_file": "model.onnx",
+    "sample_rate": 44100,
+    "weights_sha256": "26090570915e0b7968c628d34767b3b209eba3d8567b977b2be02d800c4929f8",
+    "license": "MIT",
+    "allow_commercial": true,
+    "inputs": [
+      {
+        "name": "x",
+        "kind": "phoneme_ids"
+      },
+      {
+        "name": "x_lengths",
+        "kind": "length"
+      },
+      {
+        "name": "midi",
+        "kind": "midi"
+      }
+    ],
+    "output": "audio"
+  }
+}
